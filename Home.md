@@ -12,3 +12,4 @@
 * [Web Whiteboard](http://webwhiteboard.com/#/): Online whiteboard to share
 * [ShareDrop.io](https://www.sharedrop.io/) p2p sharing files within your LAN with WebRTC
 * [Imgur](http://imgur.com/) Upload and share pictures
+* [UserSnap](https://usersnap.com/) : Visual and annotated feedback with screenshots

@@ -13,3 +13,4 @@
 * [ShareDrop.io](https://www.sharedrop.io/) p2p sharing files within your LAN with WebRTC
 * [Imgur](http://imgur.com/) Upload and share pictures
 * [UserSnap](https://usersnap.com/) : Visual and annotated feedback with screenshots
+* [CURL.IO](http://curl.io/) : upload files from your terminal

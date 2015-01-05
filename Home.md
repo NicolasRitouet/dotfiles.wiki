@@ -7,8 +7,8 @@
 * [Gigutter](https://github.com/jisaacks/GitGutter): Display git diff in sublime (gutter area)
 
 
-# useful online services
-*  [Mocky.io](http://www.mocky.io/): Mock your rest API
+# Useful online services
+* [Mocky.io](http://www.mocky.io/): Mock your rest API
 * [Regex IDE](http://regex101.com/): Nice, easy and helpful UI to build your regular expression
 * [IDEone](http://ideone.com/): Polyglott online IDE (and compiler)
 * [What's my browser](http://www.whatsmybrowser.org/): Detects your browser and shares your browser details (useful to get the browser details of a client)

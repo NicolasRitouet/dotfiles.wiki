@@ -3,6 +3,9 @@
 * [Base](http://menial.co.uk/base/): Macosx client for sqlite3
 * [Coderunner](http://krillapps.com/coderunner/): Polyglott REPL
 
+# Usefull sublime plugins
+* [Gigutter](https://github.com/jisaacks/GitGutter): Display git diff in sublime (gutter area)
+
 
 # useful online services
 *  [Mocky.io](http://www.mocky.io/): Mock your rest API

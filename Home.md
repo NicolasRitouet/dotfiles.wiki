@@ -3,7 +3,7 @@
 * [Base](http://menial.co.uk/base/): Macosx client for sqlite3
 * [Coderunner](http://krillapps.com/coderunner/): Polyglott REPL
 
-# Usefull sublime plugins
+# Useful sublime plugins
 * [Gigutter](https://github.com/jisaacks/GitGutter): Display git diff in sublime (gutter area)
 
 
